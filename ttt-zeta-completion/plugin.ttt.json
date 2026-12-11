@@ -1,0 +1,20 @@
+{
+  "name": "ttt-zeta-completion",
+  "displayName": "Zeta",
+  "description": "Inline Zeta edit predictions with Tab acceptance and Escape dismissal",
+  "version": "0.1.0",
+  "entry": "init.lua",
+  "api": 1,
+  "permissions": {
+    "commands": true,
+    "keybindings": true,
+    "editor.read": true,
+    "editor.write": true,
+    "editor.decorations": true,
+    "events.editor": true,
+    "events.file": true,
+    "network.http": ["localhost", "127.0.0.1"],
+    "settings": true,
+    "settings_keys": ["zeta.*"]
+  }
+}
