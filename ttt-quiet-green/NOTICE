@@ -1,0 +1,9 @@
+Quiet Green adapts the Quiet palette from Fresh v0.5.10.
+Original project copyright (c) Noam Lewis.
+TTT adaptation copyright (c) 2026 Theodore Aptekarev.
+
+Source: https://github.com/sinelaw/fresh/blob/v0.5.10/crates/fresh-editor-core/themes/quiet.json
+Project license: https://github.com/sinelaw/fresh/blob/v0.5.10/LICENSE
+
+This package is distributed under the GNU General Public License, version 3
+or, at your option, any later version. See LICENSE.

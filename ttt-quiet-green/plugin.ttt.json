@@ -1,0 +1,25 @@
+{
+  "name": "ttt-quiet-green",
+  "displayName": "Quiet Green",
+  "version": "0.1.0",
+  "description": "Muted dark colors with green Git additions and hidden menu and borders",
+  "entry": "init.lua",
+  "api": 1,
+  "themes": [
+    {
+      "path": "themes/quiet-green.json",
+      "name": "quiet-green"
+    }
+  ],
+  "permissions": {
+    "commands": true,
+    "settings": true,
+    "settings_keys": [
+      "theme",
+      "editor.menuBar",
+      "editor.borderStyle",
+      "editor.transparentBackground",
+      "explorer.gitStatusColors"
+    ]
+  }
+}
