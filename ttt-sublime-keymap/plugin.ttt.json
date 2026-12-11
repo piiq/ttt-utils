@@ -1,0 +1,14 @@
+{
+  "name": "ttt-sublime-keymap",
+  "displayName": "Sublime",
+  "description": "Sublime editing shortcuts with line, word, and file navigation",
+  "version": "0.1.0",
+  "entry": "init.lua",
+  "api": 1,
+  "permissions": {
+    "commands": true,
+    "keybindings": true,
+    "editor.read": true,
+    "editor.write": true
+  }
+}

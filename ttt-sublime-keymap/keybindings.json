@@ -1,0 +1,21 @@
+{
+  "editor.goToFileEnd": "ctrl+down",
+  "editor.goToFileStart": "ctrl+up",
+  "editor.goToLineEnd": "ctrl+right",
+  "editor.goToLineStart": "ctrl+left",
+  "editor.moveWordLeft": "alt+left",
+  "editor.moveWordRight": "alt+right",
+  "editor.selectCharLeft": "shift+left",
+  "editor.selectCharRight": "shift+right",
+  "editor.selectToFileEnd": "ctrl+shift+down",
+  "editor.selectToFileStart": "ctrl+shift+up",
+  "editor.selectToLineEnd": "ctrl+shift+right",
+  "editor.selectToLineStart": "ctrl+shift+left",
+  "editor.selectWordLeft": "shift+alt+left",
+  "editor.selectWordRight": "shift+alt+right",
+  "editor.sortLinesAsc": "",
+  "editor.toggleDiff": "ctrl+k g",
+  "sidebar.outline": "ctrl+k o",
+  "view.scrollLineDown": "",
+  "view.scrollLineUp": ""
+}
