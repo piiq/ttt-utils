@@ -1,0 +1,4 @@
+.DS_Store
+.rumdl_cache/
+.env
+.env.*
